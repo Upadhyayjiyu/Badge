@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Badge Designs — Responsive Showcase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Badge Designs — responsive showcase</h1>
+        <p class="lead">Circular, ribbon, progress and image-backed badges. All responsive — copy and reuse the HTML snippets shown below each card.</p>
+      </div>
+      <div class="controls">
+        <button class="btn" id="toggleTheme">Toggle dark</button>
+        <button class="btn" id="downloadHTML">Download HTML</button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Circular / year badges -->
+      <div class="card">
+        <div class="card-head"><strong>Year / Tenure Badges</strong><span class="muted">Years on platform</span></div>
+        <div class="badge-row">
+          <div class="badge-round g1">
+            <div class="label">10</div>
+            <div class="sub">Years</div>
+          </div>
+          <div class="badge-round g2">
+            <div class="label">3</div>
+            <div class="sub">Years</div>
+          </div>
+          <div class="badge-round g3">
+            <div class="label">1</div>
+            <div class="sub">Year</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ribbon / achievement -->
+      <div class="card">
+        <div class="card-head"><strong>Ribbon / Achievement</strong><span class="muted">Milestones & titles</span></div>
+        <div class="badge-row">
+          <div class="badge-ribbon">
+            <div class="shield g2">Pro</div>
+            <div>
+              <div class="r-title">Pro Contributor</div>
+              <div class="r-sub">500 helpful posts</div>
+            </div>
+            <div class="ribbon-tail"></div>
+          </div>
+
+          <div class="badge-ribbon">
+            <div class="shield g3">VIP</div>
+            <div>
+              <div class="r-title">Early Supporter</div>
+              <div class="r-sub">Joined in 2016</div>
+            </div>
+            <div class="ribbon-tail pink"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Progress / level -->
+      <div class="card">
+        <div class="card-head"><strong>Progress / Level</strong><span class="muted">Skill levels or completion</span></div>
+        <div class="badge-row">
+          <div class="progress-wrap">
+            <div class="progress-circle" style="--p:72">
+              <div class="num">72%</div>
+            </div>
+            <div class="progress-info">
+              <div class="r-title">Onboarding</div>
+              <div class="muted">72% complete</div>
+            </div>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="progress-circle orange" style="--p:45">
+              <div class="num">45%</div>
+            </div>
+            <div class="progress-info">
+              <div class="r-title">Profile setup</div>
+              <div class="muted">45% complete</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image badge -->
+      <div class="card">
+        <div class="card-head"><strong>Image-backed Badges</strong><span class="muted">Category or theme</span></div>
+        <div class="badge-row">
+          <div class="badge-img" style="background-image:url('https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=600&q=60')">
+            Travel
+          </div>
+          <div class="badge-img" style="background-image:url('https://images.unsplash.com/photo-1522202195460-21e09c6a83a3?auto=format&fit=crop&w=600&q=60')">
+            Tech
+          </div>
+          <div class="badge-img" style="background-image:url('https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=600&q=60')">
+            Coding
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2025 Badge Showcase</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
